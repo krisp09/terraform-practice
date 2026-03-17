@@ -1,0 +1,18 @@
+# Local terraform directory (contains the providers/plugins)
+.terraform/
+
+# State files (NEVER push these - they contain secrets in plain text)
+*.tfstate
+*.tfstate.backup
+*.tfstate.lock.info
+
+# Variable files that might contain secrets
+*.tfvars
+*.tfvars.json
+
+# Crash logs
+crash.log
+
+# Ignore sensitive override files
+override.tf
+override.tf.json
