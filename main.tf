@@ -19,7 +19,7 @@ provider "aws" {
   }
 }*/
 module "ec2_iam_role" {
-  source          = "https://github.com/krisp09/terraform-modules/tree/dev/iam"
+  source          = "github.com/krisp09/terraform-modules//iam?ref=dev"
   role_name       = "my-app-ec2-role"
   trusted_service = "ec2.amazonaws.com"
 }
