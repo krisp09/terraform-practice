@@ -9,7 +9,7 @@ terraform {
 
 provider "aws" {
   region  = "ap-south-1"
-  profile = "hero-dev" # This matches the name you chose in 'aws configure sso'
+  profile = "static-user" # This matches the name you chose in 'aws configure sso'
 }
 
 /*resource "aws_vpc" "hero_vpc" {
